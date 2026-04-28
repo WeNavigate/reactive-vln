@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="Reactive Control for Discrete-Action Vision-Language Navigation">
+  <meta name="keywords" content="Vision-Language Navigation, Embodied AI, Reinforcement Learning">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reactive Control for Discrete-Action Vision-Language Navigation</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div class="navbar-menu">
+    <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
+      <a class="navbar-item" href="https://your-org.github.io">
+      <span class="icon">
+          <i class="fas fa-home"></i>
+      </span>
+      </a>
+
+      <div class="navbar-item has-dropdown is-hoverable">
+        <a class="navbar-link">
+          More Research
+        </a>
+        <div class="navbar-dropdown">
+          <a class="navbar-item" href="https://your-org.github.io">
+            Your Organization
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Reactive Control for Discrete-Action Vision-Language Navigation: Bridging CoT-VLN Planners and Smooth Execution</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://orcid.org/0009-0008-8061-9300">Lakmina Gamage</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="https://orcid.org/0009-0004-4925-5589">Vishwani Geeganage</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="https://orcid.org/0000-0001-9121-3383">B.H. Sudantha</a><sup>1</sup>,
+            </span>
+            <span class="author-block">
+              <a href="https://orcid.org/0000-0002-5775-5047">Chinthaka Premachandra</a><sup>2</sup>
+            </span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>University of Moratuwa,</span>
+            <span class="author-block"><sup>2</sup>Shibaura Institute of Technology</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- PDF Link. -->
+              <span class="link-block">
+                <a href="https://arxiv.org/pdf/YOUR_ARXIV_ID.pdf"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://arxiv.org/abs/YOUR_ARXIV_ID"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+              <!-- Video Link. -->
+              <span class="link-block">
+                <a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-youtube"></i>
+                  </span>
+                  <span>Video</span>
+                </a>
+              </span>
+              <!-- Code Link. -->
+              <span class="link-block">
+                <a href="https://github.com/YOUR_ORG/reactive-vln"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+              <!-- Dataset Link. -->
+              <span class="link-block">
+                <a href="https://huggingface.co/YOUR_ORG/reactive-vln-controller"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="far fa-images"></i>
+                  </span>
+                  <span>Models</span>
+                  </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img src="./static/images/teaser.png" alt="Teaser figure showing collision avoidance"/>
+      <h2 class="subtitle has-text-centered">
+        <span class="dnerf">Reactive VLN Controller</span> enables collision-free navigation by providing per-step reactive obstacle avoidance without modifying the frozen VLM planner.
+      </h2>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Abstract. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Discrete vision-language navigation systems face a critical planning-execution 
+            gap: planners predict action chunks while agents execute commands step-by-step, 
+            unable to respond to obstacles appearing during execution. This problem is 
+            amplified in modern Chain-of-Thought VLN systems where inference takes several 
+            seconds per chunk.
+          </p>
+          <p>
+            We address this with a hierarchical architecture that inserts 
+            a learned low-level controller between a frozen VLM planner (FantasyVLN) and 
+            the Habitat simulator. The controller operates at every action step, receiving 
+            depth observations and VLM commands, deciding whether to execute, override, or 
+            hold position. Our compact CNN policy (144K parameters) trains with PPO using 
+            offline replay that pre-records VLM sequences, eliminating inference overhead 
+            for single-GPU training.
+          </p>
+          <p>
+            On HM3D minival, our controller achieves <strong>100% collision-free navigation with 95% task 
+            completion</strong> versus 20% collision-free and 85% completion for raw VLM execution. 
+            Our modular design provides per-step reactive safety for any discrete VLN planner.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+
+    <!-- Paper video. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Video</h2>
+        <div class="publication-video">
+          <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID?rel=0&amp;showinfo=0"
+                  frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+    <!--/ Paper video. -->
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+
+    <!-- Architecture. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">System Architecture</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            Our system uses a two-tier hierarchical design:
+          </p>
+          <ul>
+            <li><strong>High-level planner (FantasyVLN, frozen)</strong>: Reasons about goal semantics and produces discrete action chunks</li>
+            <li><strong>Low-level controller (learned via PPO)</strong>: Makes per-step execution decisions based on live depth observations</li>
+          </ul>
+        </div>
+        <div class="content has-text-centered">
+          <img src="./static/images/architecture.png" alt="System architecture diagram" style="max-width: 90%;"/>
+        </div>
+      </div>
+    </div>
+    <!--/ Architecture. -->
+
+    <!-- Results. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Results</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            Our PPO controller achieves <strong>100% collision-free episodes</strong> (20/20) with zero mean collisions, 
+            eliminating all collision events compared to the raw VLM baseline (14.80 collisions per episode).
+          </p>
+        </div>
+
+        <div class="content has-text-centered">
+          <img src="./static/images/results_table.png" alt="Results table" style="max-width: 80%;"/>
+        </div>
+
+        <h3 class="title is-4">Qualitative Examples</h3>
+        <div class="content has-text-centered">
+          <img src="./static/images/img2.png" alt="Collision avoidance examples" style="max-width: 100%;"/>
+          <p class="has-text-justified">
+            Examples of collision avoidance decisions made on a single trajectory. In each case, 
+            the PPO controller overrides the VLM command based on depth information, preventing future collisions.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Results. -->
+
+  </div>
+</section>
+
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@inproceedings{gamage2026reactive,
+  title={Reactive Control for Discrete-Action Vision-Language Navigation: Bridging CoT-VLN Planners and Smooth Execution},
+  author={Gamage, Lakmina and Geeganage, Vishwani and Sudantha, B.H. and Premachandra, Chinthaka},
+  booktitle={IEEE Conference},
+  year={2026}
+}</code></pre>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link"
+         href="https://arxiv.org/pdf/YOUR_ARXIV_ID.pdf">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+      <a class="icon-link" href="https://github.com/YOUR_ORG/reactive-vln" class="external-link" disabled>
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            This website is based on the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> template, 
+            which is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
